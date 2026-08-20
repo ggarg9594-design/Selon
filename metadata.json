@@ -1,0 +1,6 @@
+{
+  "name": "Royal Salon & Training Institute",
+  "description": "Premium Unisex Salon & Professional Beauty Training Institute in Main Market, Sahnewal, Punjab. Ladies & Gents Hair, Makeup, Dermaplaning, and Academy Courses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
